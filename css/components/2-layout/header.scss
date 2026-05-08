@@ -1,0 +1,35 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  &__inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 27px 0;
+    h4 {
+      font-family: $mainFont;
+      font-weight: 900;
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      padding: 20px 0;
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

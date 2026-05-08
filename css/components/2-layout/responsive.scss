@@ -1,0 +1,258 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  h1 {
+    font-size: 120px;
+  }
+  h2 {
+    &.big {
+      font-size: 45px;
+    }
+  }
+  p {
+    &.big {
+      font-size: 22px;
+    }
+  }
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    max-width: 1080px;
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 100px;
+  }
+  h2 {
+    font-size: 35px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h3 {
+    font-size: 24px;
+  }
+  h4 {
+    font-size: 22px;
+  }
+  h6 {
+    font-size: 18px;
+  }
+  p {
+    &.big {
+      font-size: 20px;
+    }
+  }
+  body {
+    font-size: 18px;
+  }
+  .button {
+    font-size: 22px;
+    line-height: 150%;
+    padding: 10px 24px;
+    max-width: 320px;
+  }
+  .subhead {
+    font-size: 14px;
+    height: 38px;
+  }
+  @include hero-xxxlg-xxxxlg;
+  @include difference-xxxlg-xxxxlg;
+  @include pricing-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1 {
+    font-size: 90px;
+  }
+  //   @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  h2 {
+    font-size: 30px;
+    &.big {
+      font-size: 35px;
+    }
+  }
+  h3 {
+    font-size: 22px;
+  }
+  h4 {
+    font-size: 20px;
+  }
+  h6 {
+    font-size: 16px;
+  }
+  p {
+    &.big {
+      font-size: 18px;
+    }
+  }
+  body {
+    font-size: 16px;
+  }
+  .button {
+    font-size: 20px;
+    max-width: 270px;
+  }
+  @include features-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include difference-xlg-xxlg;
+  @include change-xlg-xxlg;
+  @include pricing-xlg-xxlg;
+  @include gallery-xlg-xxlg;
+  @include guarantee-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 75px;
+  }
+  @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 65px;
+    span {
+      transform: translateX(15%);
+      margin-top: 8px;
+    }
+  }
+  h2 {
+    font-size: 26px;
+    &.big {
+      font-size: 30px;
+    }
+  }
+  h3 {
+    font-size: 20px;
+  }
+  h4 {
+    font-size: 18px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+  }
+  .button {
+    font-size: 18px;
+    max-width: 200px;
+  }
+  .subhead {
+    font-size: 12px;
+    height: 36px;
+  }
+  @include hero-md-lg;
+  @include offer-md-lg;
+  @include benefits-md-lg;
+  @include features-md-lg;
+  @include about-md-lg;
+  @include difference-md-lg;
+  @include change-md-lg;
+  @include pricing-md-lg;
+  @include gallery-md-lg;
+  @include guarantee-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 55px;
+  }
+  @include hero-sm-md;
+  @include benefits-sm-md;
+  @include features-sm-md;
+  @include about-sm-md;
+  @include difference-sm-md;
+  @include pricing-sm-md;
+  @include gallery-sm-md;
+  @include guarantee-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  h1 {
+    font-size: 50px;
+    span {
+      transform: translateX(24px);
+      margin-top: 3px;
+    }
+  }
+  h2 {
+    font-size: 24px;
+    &.big {
+      font-size: 24px;
+    }
+  }
+  h3 {
+    font-size: 18px;
+  }
+  h4 {
+    font-size: 16px;
+  }
+  h6 {
+    font-size: 14px;
+  }
+  p {
+    &.big {
+      font-size: 14px;
+    }
+  }
+  body {
+    font-size: 14px;
+  }
+  .button {
+    font-size: 16px;
+    max-width: 155px;
+    padding: 7px 20px;
+  }
+  @include hero-sm-md-extra;
+  @include benefits-sm-md-extra;
+  @include pricing-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h3 {
+    font-size: 16px;
+  }
+  h4 {
+    font-size: 14px;
+  }
+  h6 {
+    font-size: 12px;
+  }
+  .subhead {
+    font-size: 12px;
+    height: 28px;
+    padding: 2px 5px;
+  }
+  @include header-xsm-sm;
+  @include offer-xsm-sm;
+  @include benefits-xsm-sm;
+  @include features-xsm-sm;
+  @include difference-xsm-sm;
+  @include change-xsm-sm;
+  @include faq-xsm-sm;
+  @include gallery-xsm-sm;
+  @include guarantee-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  h1 {
+    font-size: 40px;
+  }
+  @include pricing-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}
